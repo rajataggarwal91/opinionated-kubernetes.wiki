@@ -3,7 +3,6 @@ Tooling
 * https://github.com/jakoblorz/grpc-scaffold
 * TBD
 
-
 - Cluster management:
 https://aws-quickstart.github.io/cdk-eks-blueprints/addons/aws-load-balancer-controller/
  
